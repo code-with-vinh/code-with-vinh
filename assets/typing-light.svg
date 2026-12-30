@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 40" role="img" aria-labelledby="t">
+<title id="t">A terminal typing: ./mvnw spring-boot:run, go run ./cmd/api, docker compose up -d, kubectl get pods</title>
+<style>
+text{font:20px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;fill:#1f2328;white-space:pre}
+.p{fill:#b45309;font-weight:700}
+.cur{fill:#b45309;animation:b 1s step-end infinite}
+@keyframes b{50%{opacity:0}}
+@keyframes l0{0%{opacity:1}25%{opacity:0}100%{opacity:0}}
+@keyframes r0{0%,2.188%{transform:translateX(-264px);animation-timing-function:steps(22,end)}11.812%,100%{transform:translateX(0)}}
+.l0{animation:l0 16s step-end infinite}.r0{animation:r0 16s infinite}
+@keyframes l1{0%{opacity:0}25%{opacity:1}50%{opacity:0}100%{opacity:0}}
+@keyframes r1{0%,27.187%{transform:translateX(-192px);animation-timing-function:steps(16,end)}34.188%,100%{transform:translateX(0)}}
+.l1{animation:l1 16s step-end infinite}.r1{animation:r1 16s infinite}
+@keyframes l2{0%{opacity:0}50%{opacity:1}75%{opacity:0}100%{opacity:0}}
+@keyframes r2{0%,52.188%{transform:translateX(-240px);animation-timing-function:steps(20,end)}60.938%,100%{transform:translateX(0)}}
+.l2{animation:l2 16s step-end infinite}.r2{animation:r2 16s infinite}
+@keyframes l3{0%{opacity:0}75%{opacity:1}100%{opacity:1}}
+@keyframes r3{0%,77.188%{transform:translateX(-192px);animation-timing-function:steps(16,end)}84.188%,100%{transform:translateX(0)}}
+.l3{animation:l3 16s step-end infinite}.r3{animation:r3 16s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="c0"><rect class="r0" x="24" y="0" width="264" height="40"/></clipPath><clipPath id="c1"><rect class="r1" x="24" y="0" width="192" height="40"/></clipPath><clipPath id="c2"><rect class="r2" x="24" y="0" width="240" height="40"/></clipPath><clipPath id="c3"><rect class="r3" x="24" y="0" width="192" height="40"/></clipPath></defs>
+<text class="p" x="0" y="27">$</text>
+<g class="l0" opacity="1"><g clip-path="url(#c0)"><text x="24" y="27" textLength="264">./mvnw spring-boot:run</text></g><g class="r0"><rect class="cur" x="291" y="10" width="10" height="22"/></g></g>
+<g class="l1" opacity="0"><g clip-path="url(#c1)"><text x="24" y="27" textLength="192">go run ./cmd/api</text></g><g class="r1"><rect class="cur" x="219" y="10" width="10" height="22"/></g></g>
+<g class="l2" opacity="0"><g clip-path="url(#c2)"><text x="24" y="27" textLength="240">docker compose up -d</text></g><g class="r2"><rect class="cur" x="267" y="10" width="10" height="22"/></g></g>
+<g class="l3" opacity="0"><g clip-path="url(#c3)"><text x="24" y="27" textLength="192">kubectl get pods</text></g><g class="r3"><rect class="cur" x="219" y="10" width="10" height="22"/></g></g>
+</svg>

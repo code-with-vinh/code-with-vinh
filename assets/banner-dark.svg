@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 870 250" role="img" aria-labelledby="t d">
+<title id="t">Nguyễn Quang Vinh</title>
+<desc id="d">A request travelling from a client through an API, Kafka and a worker into PostgreSQL, with Redis as a cache.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.name{font-size:62px;font-weight:700;letter-spacing:-1.5px;fill:#f0f6fc}
+.node{font-size:17px;font-weight:600;fill:#f0f6fc;text-anchor:middle}
+.wire{fill:none;stroke:#3d444d;stroke-width:2}
+.pulse{fill:none;stroke:#f2a33a;stroke-width:3;stroke-linecap:round;stroke-dasharray:36 600;stroke-dashoffset:36;animation:go 4.5s linear infinite}
+@keyframes go{to{stroke-dashoffset:-560}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none;opacity:0}}
+</style>
+<text class="name" x="0" y="112">Nguyễn</text>
+<text class="name" x="0" y="182">Quang Vinh</text>
+<path class="wire" d="M550 125H570"/>
+<path class="wire" d="M630 103V67"/>
+<path class="wire" d="M630 147V183"/>
+<path class="wire" d="M690 125H730"/>
+<path class="wire" d="M790 147V183"/>
+<path class="wire" d="M730 205H690"/>
+<path class="pulse" d="M490 125H790V205H630"/>
+<rect x="430" y="103" width="120" height="44" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="2"/><text class="node" x="490" y="131">Client</text>
+<rect x="570" y="103" width="120" height="44" rx="6" fill="#151b23" stroke="#f2a33a" stroke-width="2"/><text class="node" x="630" y="131">API</text>
+<rect x="570" y="23" width="120" height="44" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="2"/><text class="node" x="630" y="51">Redis</text>
+<rect x="570" y="183" width="120" height="44" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="2"/><text class="node" x="630" y="211">PostgreSQL</text>
+<rect x="730" y="103" width="120" height="44" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="2"/><text class="node" x="790" y="131">Kafka</text>
+<rect x="730" y="183" width="120" height="44" rx="6" fill="#151b23" stroke="#3d444d" stroke-width="2"/><text class="node" x="790" y="211">Worker</text>
+</svg>
